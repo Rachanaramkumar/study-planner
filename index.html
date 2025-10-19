@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-Level Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 My Study Planner</h1>
+            <p>Organize your tasks like a pro</p>
+        </header>
+
+        <section class="assignment-form">
+            <input type="text" id="assignment-title" placeholder="Task Title">
+            <input type="date" id="assignment-date">
+            <select id="assignment-priority">
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High</option>
+            </select>
+            <button id="add-assignment">Add Task</button>
+        </section>
+
+        <section class="controls">
+            <button id="sort-date">Sort by Date ⬇️</button>
+            <button id="filter-high">Show High Priority ⚡</button>
+            <button id="show-all">Show All 📝</button>
+        </section>
+
+        <ul id="assignment-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
